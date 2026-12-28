@@ -1,0 +1,13 @@
+shot,name,frame_in,frame_out,frames,camera,lens_in_mm,lens_out_mm
+SH01,Opposite corners,1,60,60,CAM_SH01,36.0,40.0
+SH02,First lock,61,120,60,CAM_SH02,40.0,39.0
+SH03,Driving in,121,180,60,CAM_SH03,43.0,36.0
+SH04,Turntable,181,240,60,CAM_SH04,38.0,38.0
+SH05,Break away,241,300,60,CAM_SH05,34.0,37.0
+SH06,Second charge,301,360,60,CAM_SH06,40.0,34.0
+SH07,Run to the rim,361,420,60,CAM_SH07,37.0,39.0
+SH08,Brace,421,480,60,CAM_SH08,44.0,44.0
+SH09,Under the guard,481,540,60,CAM_SH09,35.0,36.0
+SH10,Tip over,541,600,60,CAM_SH10,38.0,40.0
+SH11,Impact,601,660,60,CAM_SH11,34.0,34.0
+SH12,Last signal,661,720,60,CAM_SH12,38.0,36.0

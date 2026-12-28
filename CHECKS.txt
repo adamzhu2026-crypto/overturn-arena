@@ -1,0 +1,63 @@
+Blender 4.5.18 LTS | EEVEE | Windows x64 / 2026-12-28
+blender -b --factory-startup --disable-autoexec 01_project/OVERTURN.blend --python-exit-code 13 -t 3 --python 01_project/verify.py -- images
+PASS 01 timeline and units
+SETTINGS PNG 16 RGB 1280 720 100 BLENDER_EEVEE_NEXT 8 Standard //..\04_render\SH01\####
+PASS 02 RGB16 and EEVEE settings
+PASS 03 self contained and keyed
+PASS 04 bound cameras vs shotlist
+PASS 05 two linked 15-bone rigs
+PASS 06 four mechanical locks, three waves, 118 sparks and ten impact cores
+META 2623 2548 28 157
+CAMERA (0.14906054735183716, 540, 'ARGON') (1.760089910075686, 148) 0 []
+EDGES [(0.18637686967849731, 38, 'FLINT'), (0.2170897126197815, 116, 'ARGON'), (0.2518492341041565, 163, 'FLINT'), (0.18388909101486206, 239, 'FLINT'), (0.18854600191116333, 280, 'FLINT'), (0.22405022382736206, 306, 'ARGON'), (0.22039002180099487, 420, 'FLINT'), (0.2726147770881653, 458, 'ARGON'), (0.14906054735183716, 540, 'ARGON'), (0.15808463096618652, 591, 'FLINT'), (0.2101004421710968, 660, 'FLINT'), (0.1733415126800537, 663, 'FLINT')]
+FLOOR (0.000499063427386634, 'ARGON / Sole.001', 7) [(0.000499063427386634, 'ARGON / Sole.001', 7), (0.0004990661493142652, 'ARGON / Sole.001', 483), (0.0004991014958654234, 'ARGON / Sole.001', 325)] MOVES (0.13077874636006348, 590) SPACE (0.5636707732341201, 514)
+GRIP 666 (1.966275835419498e-06, 491, 3) (1.0, 1.0) (0.05999999865889549, 587) (2.359999895095825, 631)
+HEIGHT [(1, (0.8414, 0.8496, 1.5054, 1.5102)), (90, (0.7802, 0.7353, 1.4222, 1.3698)), (260, (0.7325, 0.7553, 1.3751, 1.4047)), (310, (0.7937, 0.8009, 1.4394, 1.4662)), (360, (0.7348, 0.7011, 1.369, 1.3392)), (465, (0.7291, 0.7294, 1.3849, 1.3859)), (513, (0.6692, 0.7276, 1.3038, 1.3622)), (540, (0.794, 0.8111, 1.4265, 1.4752)), (560, (0.7438, 0.88, 1.3867, 1.4696)), (580, (0.777, 0.6255, 1.388, 1.0062)), (591, (0.7657, 0.1784, 1.3769, 0.1934)), (611, (0.7479, 0.198, 1.3659, 0.213)), (650, (0.7945, 0.177, 1.438, 0.192)), (677, (0.8034, 0.177, 1.4683, 0.192)), (720, (0.8067, 0.177, 1.4695, 0.192))]
+PASS 07 666 paired contacts during two grapple sequences
+PASS 08 ARGON falls and stays down, FLINT stands
+PASS 09 armour vertices clear the mat and heads stay apart
+PASS 10 heads framed and twelve camera moves
+PASS 11 close, break, re-engage, release and shock wave
+PASS 12 720 numbered RGB16 PNG frames
+VERIFIED OVERTURN
+-- test-short [expected exit code 13]
+RuntimeError: 01 timeline and units
+-- test-format [expected exit code 13]
+RuntimeError: 02 RGB16 and EEVEE settings
+-- test-cut [expected exit code 13]
+RuntimeError: 04 bound cameras vs shotlist
+-- test-fx [expected exit code 13]
+RuntimeError: 06 four mechanical locks, three waves, 118 sparks and ten impact cores
+-- test-hit [expected exit code 13]
+RuntimeError: 07 666 paired contacts during two grapple sequences
+-- test-fall [expected exit code 13]
+RuntimeError: 08 ARGON falls and stays down, FLINT stands
+
+FFmpeg 7.1
+python 05_edit/encode.py ffmpeg
+DECODE OVERTURN.mp4 1280 720 30.0 s 17377217
+DECODE SH01_proxy.mp4 640 60 2.5 s 169508
+SHEET SH01 ['0001.png', '0030.png', '0060.png']
+DECODE SH02_proxy.mp4 640 60 2.5 s 161955
+SHEET SH02 ['0061.png', '0090.png', '0120.png']
+DECODE SH03_proxy.mp4 640 60 2.5 s 241599
+SHEET SH03 ['0121.png', '0150.png', '0180.png']
+DECODE SH04_proxy.mp4 640 60 2.5 s 125560
+SHEET SH04 ['0181.png', '0210.png', '0240.png']
+DECODE SH05_proxy.mp4 640 60 2.5 s 216536
+SHEET SH05 ['0241.png', '0270.png', '0300.png']
+DECODE SH06_proxy.mp4 640 60 2.5 s 198457
+SHEET SH06 ['0301.png', '0330.png', '0360.png']
+DECODE SH07_proxy.mp4 640 60 2.5 s 174421
+SHEET SH07 ['0361.png', '0390.png', '0420.png']
+DECODE SH08_proxy.mp4 640 60 2.5 s 245682
+SHEET SH08 ['0421.png', '0450.png', '0480.png']
+DECODE SH09_proxy.mp4 640 60 2.5 s 210345
+SHEET SH09 ['0481.png', '0510.png', '0540.png']
+DECODE SH10_proxy.mp4 640 60 2.5 s 196714
+SHEET SH10 ['0541.png', '0570.png', '0600.png']
+DECODE SH11_proxy.mp4 640 60 2.5 s 162543
+SHEET SH11 ['0601.png', '0630.png', '0660.png']
+DECODE SH12_proxy.mp4 640 60 2.5 s 137389
+SHEET SH12 ['0661.png', '0690.png', '0720.png']
+FINISHED
